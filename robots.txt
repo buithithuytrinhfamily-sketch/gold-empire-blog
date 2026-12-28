@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://goldempirefx.com/sitemap.xml
+Sitemap: https://goldempirefx.com/sitemap_index.xml
