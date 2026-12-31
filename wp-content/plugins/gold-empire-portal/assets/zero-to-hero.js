@@ -187,6 +187,8 @@ function numeric(node,q,used,again){
 function doBox(node,slug){node.replaceChildren();const q=T[slug].act();q.options?choices(node,q,null,()=>begin(slug)):numeric(node,q,()=>begin(slug),()=>{doBox(node,slug);node.querySelector('input').focus();});}
 
 const isDone=x=>!!state().done[x];
+const INVITE={'reading-a-currency-pair':{t:'Now read a gold price in a real post',p:'XAU/USD is gold priced in dollars. On the free Gold Empire channel you can practise reading it: which side is getting stronger, and where the idea would be wrong. Some words will be new, and that is fine. You do not need to trade.',b:'Read along on Telegram'}};
+function invite(v){const c=el('aside','ge-invite');c.setAttribute('aria-label','Free Telegram channel');c.append(el('p','ge-invite-title',v.t),el('p','',v.p));const a=el('a','ge-invite-btn',v.b);a.href='https://t.me/+x4IW75M1-j8wNjY1';a.target='_blank';a.rel='noopener';a.dataset.geInvite='lesson';c.append(a,el('p','ge-invite-note','Free to join. We also offer a paid membership, and we earn commission from a partner broker when people open an account through us and trade. Gold trading carries a high risk of loss.'));return c;}
 function lessonCheck(node,slug){
  node.replaceChildren();const no=noOf(slug),lv=levelOf(slug),qs=shuffle(T[slug].ask).map(f=>f());let n=0,right=0;
  if(isDone(slug))node.append(el('p','meta','You have already finished this lesson. Answering again is good practice and does not remove your XP.'));
@@ -200,7 +202,7 @@ function lessonCheck(node,slug){
   if(!saved)out.append(el('p','meta','Your browser blocked saving, so this progress will be gone when you close the page.'));
   const row=el('div','zth-row');
   if(ok){const i=OPEN.indexOf(slug),end=i===OPEN.length-1,a=el('a','button',end?'Take the Level 1 check':i===LEVEL0.length-1?'Start Level 1':'Next lesson');a.href=end?CHECK:'/learn/forex/'+OPEN[i+1]+'/';row.append(a);if(i===LEVEL0.length-1&&!state().checks.before&&!LEVEL1.some(x=>state().started[x])){const f=el('a','button secondary','See what you know first');f.href=CHECK;row.append(f);}}
-  const r=el('button','button secondary','Try again');r.type='button';r.addEventListener('click',()=>{lessonCheck(node,slug);node.querySelector('button').focus();});row.append(r);out.append(row);
+  const r=el('button','button secondary','Try again');r.type='button';r.addEventListener('click',()=>{lessonCheck(node,slug);node.querySelector('button').focus();});row.append(r);out.append(row);if(ok&&INVITE[slug])out.append(invite(INVITE[slug]));
  }
 }
 function begin(slug){startLevel(levelOf(slug));if(state().started[slug])return;change(s=>{s.started[slug]=today();});send('zth_lesson_start',{lesson:slug,lesson_no:noOf(slug),level:levelOf(slug),entry:entry()});}
