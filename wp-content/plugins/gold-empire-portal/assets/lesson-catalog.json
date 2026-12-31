@@ -144,10 +144,28 @@
     "url": "/learn/forex/a-journal-that-improves-decisions/"
   },
   {
+    "id": "where-a-stop-loss-belongs",
+    "title": "Where a stop loss belongs",
+    "course": "forex",
+    "url": "/learn/forex/where-a-stop-loss-belongs/"
+  },
+  {
+    "id": "how-much-money-to-start",
+    "title": "How much money do you need to start?",
+    "course": "forex",
+    "url": "/learn/forex/how-much-money-to-start/"
+  },
+  {
     "id": "position-sizing-from-a-loss-budget",
     "title": "Position sizing from a loss budget",
     "course": "forex",
     "url": "/learn/forex/position-sizing-from-a-loss-budget/"
+  },
+  {
+    "id": "risk-and-reward",
+    "title": "Risk and reward",
+    "course": "forex",
+    "url": "/learn/forex/risk-and-reward/"
   },
   {
     "id": "drawdown-and-recovery",

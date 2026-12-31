@@ -1,0 +1,18 @@
+.zth-swipe{display:none}
+.zth-goal{border-left:4px solid #1f6f63;background:#eef4f1;padding:12px 18px;border-radius:4px}
+.zth-box{border:1px solid #cfd9cf;border-radius:6px;padding:18px 20px;margin:18px 0;background:#fff}
+.zth-q{border:0;padding:0;margin:0 0 26px;min-width:0}
+.zth-q legend,.zth-ask{font-weight:700;line-height:1.55;padding:0;margin:0 0 10px;display:block}
+.zth-opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;min-height:46px;border:1px solid #bdcbbc;border-radius:5px;background:#fff;color:#142723;font:inherit;line-height:1.45;cursor:pointer}
+.zth-opt:hover:not(:disabled){border-color:#1f6f63}
+.zth-opt:disabled{cursor:default;color:#142723;opacity:1}
+.zth-opt[aria-pressed=true]{border-color:#1f6f63;box-shadow:inset 0 0 0 1px #1f6f63}
+.zth-opt.right{background:#e3f1e8;border-color:#2c7a55}
+.zth-opt.wrong{background:#f8e6e2;border-color:#9c4a3c}
+.zth-why{margin:10px 0 0;padding:10px 14px;border-radius:5px;background:#f4f6f1;line-height:1.6}
+.zth-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ge-portal .zth-row input{width:150px;margin:0;max-width:100%;padding:11px 12px;border:1px solid #8fa39a;border-radius:5px;font:inherit}
+.zth-result{font-size:1.1rem;font-weight:700}
+.zth-check-card{grid-column:1/-1;border-top:1px solid #e1e4dc;padding-top:14px}
+@media(max-width:600px){.zth-swipe{display:block}.zth-box{padding:14px}}
+.ge-portal .zth-box textarea{display:block;width:100%;box-sizing:border-box;padding:12px;border:1px solid #8fa39a;border-radius:5px;font:inherit;line-height:1.5}
