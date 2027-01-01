@@ -1,5 +1,14 @@
 [
  {
+  "slug": "how-to-set-stop-loss-and-take-profit-on-mt5",
+  "title": "How to Set Stop Loss and Take Profit on MT5, and Why It Gets Rejected",
+  "desc": "How to set stop loss and take profit on MT5, field by field, and the Stops level channel that rejects them. A 10 dollar gold stop risks 1,000 at one lot.",
+  "date": "2027-01-02",
+  "mod": "2027-01-02",
+  "cat": "tools-brokers",
+  "hero": "/wp-content/uploads/2027/01/how-to-set-stop-loss-and-take-profit-on-mt5.jpg"
+ },
+ {
   "slug": "how-to-copy-signals-from-telegram-to-mt5",
   "title": "How to Copy Signals From Telegram to MT5, and What It Costs",
   "desc": "How to copy signals from Telegram to MT5, by hand or with a copier tool. Filling three dollars late lifts the break even win rate from 33 to 53 per cent.",
